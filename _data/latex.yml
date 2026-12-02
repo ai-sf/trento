@@ -38,10 +38,10 @@ sezioni:
           url: "Es_3_lez3_26-27.txt"
       #   - nome: "Esercizi"
       #     url: "Esercizi_3_25-26.pdf"
-      # - testo: "Lezione 4 - extra"
-      #   urls:
-      #   - nome: "Teoria"
-      #     url: "Lezione_4_25-26.pdf"
+      - testo: "Lezione 4"
+        urls:
+        - nome: "Teoria"
+          url: "Lezione_4_26-27.pdf"
       #   - nome: "Esercizi"
       #     url: "Esercizi_4_25-26.pdf"  
 
