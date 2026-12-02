@@ -42,8 +42,8 @@ sezioni:
         urls:
         - nome: "Teoria"
           url: "Lezione_4_26-27.pdf"
-      #   - nome: "Esercizi"
-      #     url: "Esercizi_4_25-26.pdf"  
+        - nome: "Esercizio"
+          url: "Es_2_lez4_26-27.pdf"  
 
   - titolo: "Corso avanzato 2025-2026"
     testo: ""
